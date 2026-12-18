@@ -20,8 +20,9 @@
   --select-mot: #ffe7a3;
   --select-case: #f6b93b;
   --mystere: #e6c9a6;
-  color-scheme: light;
+  color-scheme: light only;
 }
+html { color-scheme: light only; forced-color-adjust: none; -webkit-forced-color-adjust: none; }
 * { box-sizing: border-box; min-width: 0; }
 html, body { margin: 0; height: 100%; }
 body {
