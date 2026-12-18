@@ -1151,7 +1151,7 @@ window.GRILLE = {
 12
 ],
 "arrow": "right-down",
-"clue": "On va souvent se faire voir chez eux"
+"clue": "On va souvent se faire voir chez lui"
 },
 {
 "dir": "V",

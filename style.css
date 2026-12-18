@@ -1,3 +1,14 @@
+/* Polices embarquées (pas de dépendance externe) */
+@font-face { font-family: "Archivo"; font-weight: 600; font-style: normal; font-display: swap; src: url("assets/fonts/archivo-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Archivo"; font-weight: 700; font-style: normal; font-display: swap; src: url("assets/fonts/archivo-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Archivo Narrow"; font-weight: 500; font-style: normal; font-display: swap; src: url("assets/fonts/archivo-narrow-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Archivo Narrow"; font-weight: 600; font-style: normal; font-display: swap; src: url("assets/fonts/archivo-narrow-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Archivo Black"; font-weight: 400; font-style: normal; font-display: swap; src: url("assets/fonts/archivo-black-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lilita One"; font-weight: 400; font-style: normal; font-display: swap; src: url("assets/fonts/lilita-one-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Shrikhand"; font-weight: 400; font-style: normal; font-display: swap; src: url("assets/fonts/shrikhand-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Caveat"; font-weight: 600; font-style: normal; font-display: swap; src: url("assets/fonts/caveat-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Caveat"; font-weight: 700; font-style: normal; font-display: swap; src: url("assets/fonts/caveat-latin-700-normal.woff2") format("woff2"); }
+
 :root {
   --fond: #fdf4d8;
   --miel: #f7c948;
@@ -38,18 +49,37 @@ button:focus-visible { outline: 3px solid var(--brun); outline-offset: 2px; }
 .top { text-align: center; }
 .top h1 {
   margin: 0;
-  font: 400 clamp(21px, 5.6vw, 40px)/1.02 "Archivo Black", Archivo, sans-serif;
-  color: var(--brun);
-  letter-spacing: -0.01em;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-weight: 400;
 }
-.top h1 span {
-  display: block;
-  font-size: 0.52em;
-  color: var(--caramel);
-  margin-top: 2px;
+.titre {
+  font: 400 clamp(26px, 7.2vw, 46px)/1 Shrikhand, "Archivo Black", cursive;
+  color: var(--brun);
+  text-shadow: 2px 2px 0 var(--miel), 4px 4px 0 var(--caramel);
+  letter-spacing: .01em;
+}
+.badge > span { display: block; white-space: nowrap; }
+.badge {
+  display: inline-block;
+  transform: rotate(-5deg);
+  background: var(--caramel);
+  border: 2px solid var(--brun-fonce);
+  border-radius: 6px;
+  padding: 3px 8px 4px;
+  font: 400 clamp(11px, 3.4vw, 19px)/1.05 "Lilita One", "Archivo Black", sans-serif;
+  color: var(--miel);
+  -webkit-text-stroke: 3.5px var(--brun-fonce);
+  paint-order: stroke fill;
+  box-shadow: 2px 2px 0 var(--brun-fonce);
+  flex: none;
+  text-align: center;
 }
 .chapeau {
-  margin: 4px 0 0;
+  margin: 2px 0 0;
   font: 700 clamp(19px, 5vw, 30px)/1.1 Caveat, cursive;
   color: var(--brun);
 }
@@ -192,17 +222,17 @@ button:focus-visible { outline: 3px solid var(--brun); outline-offset: 2px; }
 .check.tell .tip { opacity: 1; }
 
 /* Clavier */
-.kbd { display: flex; flex-direction: column; gap: 6px; }
+.kbd { display: flex; flex-direction: column; gap: 5px; }
 .kbd .rang { display: flex; gap: 4px; justify-content: center; }
 .kbd button {
   flex: 1 1 0;
-  max-width: 52px;
-  height: 46px;
+  max-width: 48px;
+  height: 40px;
   border: 0;
   border-radius: 7px;
   background: var(--miel);
   box-shadow: 0 2px 0 var(--caramel);
-  font: 700 19px/1 Archivo, sans-serif;
+  font: 700 17px/1 Archivo, sans-serif;
   color: var(--brun-fonce);
   padding: 0;
 }
@@ -210,7 +240,7 @@ button:focus-visible { outline: 3px solid var(--brun); outline-offset: 2px; }
 .kbd button.large { flex: 1.6 1 0; max-width: 84px; background: var(--brun); color: var(--miel); box-shadow: 0 2px 0 var(--brun-fonce); }
 
 @media (min-height: 900px) and (min-width: 700px) {
-  .kbd button { height: 52px; }
+  .kbd button { height: 48px; }
 }
 
 /* Dialogue « triche » */
@@ -265,8 +295,9 @@ button:focus-visible { outline: 3px solid var(--brun); outline-offset: 2px; }
 }
 
 @media (max-height: 760px) {
-  .top h1 { font-size: 22px; }
-  .chapeau { font-size: 20px; margin-top: 0; }
-  .kbd button { height: 40px; }
+  .titre { font-size: 26px; }
+  .badge { font-size: 12px; }
+  .chapeau { font-size: 19px; margin-top: 0; }
+  .kbd button { height: 36px; }
   .clue { min-height: 2.4em; font-size: 14px; }
 }

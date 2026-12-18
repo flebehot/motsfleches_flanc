@@ -20,7 +20,7 @@ Petit jeu web (HTML, CSS et JavaScript, sans installation) pour remplir la grill
 | `style.css` | les couleurs et la mise en page |
 | `app.js` | le jeu (saisie, effacement, zoom, phrase mystère, vérification d'un mot) |
 | `data.js` | la grille, sa solution, les définitions et les cases de la phrase mystère |
-| `assets/` | les flèches et les deux visuels du personnage |
+| `assets/` | les flèches, les deux visuels du personnage et les polices (`assets/fonts`) |
 
 La solution est dans `data.js` (nécessaire pour le bouton de vérification) : un joueur qui lit le code peut la trouver.
 Chaque joueur retrouve sa grille en cours s'il revient sur la page avec le même téléphone.
