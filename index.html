@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Mots fléchés - Edition spéciale Flanc et allié.e.s</title>
+<meta name="claude:search" content="Jeu de mots fléchés à remplir sur téléphone, édition spéciale entre amis, dans des tons jaune et marron. On touche une case, on tape les lettres avec un clavier à l'écran, on zoome dans la grille avec deux doigts, et certaines cases remplissent une phrase mystère affichée au-dessus de la grille. Un bouton en forme de point d'interrogation vérifie un mot rempli, avec la réaction moqueuse d'un personnage.">
+<meta name="theme-color" content="#f7c948">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo+Narrow:wght@500;600&family=Archivo:wght@600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="assets/personnage-bravo.png">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <h1>Mots fléchés <span>Edition spéciale Flanc et allié.e.s</span></h1>
+    <p class="chapeau">Remplis la grille pour trouver la phrase mystère !</p>
+  </header>
+
+  <section class="mystere" aria-label="Phrase mystère">
+    <div class="phrase" id="phrase"></div>
+  </section>
+
+  <div class="zone">
+    <main class="viewport" id="viewport" aria-label="Grille de mots fléchés. Pincez pour zoomer.">
+      <div class="board" id="board"></div>
+    </main>
+    <button type="button" id="check" class="check off" aria-label="Vérifier si mon mot est dans la grille"><span class="q">?</span><span class="tip" id="tip">Vérifier un mot rempli</span></button>
+  </div>
+
+  <div class="clue" id="clue" aria-live="polite">Touchez une case pour commencer.</div>
+
+
+  <div class="kbd" id="kbd" aria-label="Clavier"></div>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="bulle">
+    <div class="bubble" id="bulle"></div>
+    <img id="perso" src="assets/personnage.png" alt="">
+    <button type="button" id="closeModal">Fermer</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
