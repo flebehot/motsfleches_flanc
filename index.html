@@ -6,11 +6,18 @@
 <title>Mots fléchés - Edition spéciale Flanc et allié.e.s</title>
 <meta name="claude:search" content="Jeu de mots fléchés à remplir sur téléphone, édition spéciale entre amis, dans des tons jaune et marron. On touche une case, on tape les lettres avec un clavier à l'écran, on zoome dans la grille avec deux doigts, et certaines cases remplissent une phrase mystère affichée au-dessus de la grille. Un bouton en forme de point d'interrogation vérifie un mot rempli, avec la réaction moqueuse d'un personnage.">
 <meta name="theme-color" content="#f7c948">
+<!-- Aperçu affiché quand on partage le lien (Messenger, WhatsApp…) -->
+<meta property="og:title" content="Mots fléchés – Edition spéciale Flanc et allié.e.s">
+<meta property="og:description" content="Remplis la grille pour trouver la phrase mystère !">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://flebehot.github.io/motsfleches_flanc/">
+<meta property="og:image" content="https://flebehot.github.io/motsfleches_flanc/assets/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="color-scheme" content="light only">
 <meta name="supported-color-schemes" content="light">
 <meta name="darkreader-lock">
 <link rel="stylesheet" href="style.css">
-<link rel="preload" as="image" href="assets/personnage-bravo.png">
 </head>
 <body>
 <div class="app">
@@ -39,7 +46,7 @@
 <div class="modal" id="modal" hidden>
   <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="bulle">
     <div class="bubble" id="bulle"></div>
-    <img id="perso" src="assets/personnage.png" alt="">
+    <img id="perso" alt="">
     <button type="button" id="closeModal">Fermer</button>
   </div>
 </div>
